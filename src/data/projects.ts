@@ -1,3 +1,5 @@
+import liveQuoteBlotterScreenshot from "../assets/live-quote-blotter.jpg";
+import taskListApiScreenshot from "../assets/task-list-api.jpg";
 import sivterDemo from "../assets/landing-demo.gif";
 import raDemo from "../assets/ra-demo.gif";
 import lrsDemo from "../assets/lrs-services.vercel.app_(iPhone 14 Pro Max).png";
@@ -8,7 +10,7 @@ interface Project {
     slug: string;
     title: string;
     description: string;
-    img: string;
+    img?: string;
     gitUrl: string;
     liveUrl?: string;
     tools: string[];
@@ -27,6 +29,15 @@ export const projects: Project[] = [
         tools: ["React", "TypeScript", "Next.js", "NestJS", "IndexedDB", "PostgreSQL", "FastAPI", ],
         toolBackground: "#852b3c",
         edgeColor: "#862d41",
+    },
+    {
+        slug: "live-quote-blotter",
+        title: "Live Quote Blotter",
+        description: "I built a React take-home that handles out-of-order updates from a mock FX options quote stream and protects final quote states from being overwritten.",
+        img: liveQuoteBlotterScreenshot.src,
+        gitUrl: "https://github.com/brandoneastwell/spectraxe-take-home-test",
+        tools: ["React", "TypeScript", "Vite"],
+        toolBackground: "#245969",
     },
     {
         slug: "photography-app",
@@ -66,5 +77,14 @@ export const projects: Project[] = [
         liveUrl: "https://lrs-services.vercel.app/",
         tools: ["React", "TypeScript", "Tailwind CSS", "Express", "Nodemailer"],
         toolBackground: "#18567b",
+    },
+    {
+        slug: "task-list-api",
+        title: "Task List API",
+        description: "I learned GraphQL while building a typed task API with input validation, paginated results, and tests for partial updates and missing IDs.",
+        img: taskListApiScreenshot.src,
+        gitUrl: "https://github.com/brandoneastwell/task-list-api",
+        tools: ["TypeScript", "GraphQL", "Prisma", "PostgreSQL", "Vitest"],
+        toolBackground: "#50406b",
     },
 ];

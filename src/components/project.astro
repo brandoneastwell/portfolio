@@ -8,7 +8,11 @@ import arrow from '../assets/arrow-right-up-line.svg';
 <div class="foreground-plane project-plane">
     <div class="project-shell" style={`--project-tool-background: ${toolBackground}; ${edgeColor ? `--project-edge-color: ${edgeColor};` : ""}`}>
         <article class="project relative isolate flex w-full flex-col items-start justify-center gap-4 text-left overflow-hidden rounded-2xl bg-[#1A1A1B] p-6">
-            <img class="project-image absolute inset-0 -z-20 h-full w-full object-cover object-top" src={img} alt="" />
+            {img ? (
+                <img class="project-image absolute inset-0 -z-20 h-full w-full object-cover object-top" src={img} alt="" />
+            ) : (
+                <div class="project-tint absolute inset-0 -z-20" aria-hidden="true"></div>
+            )}
             <div class="project-overlay absolute inset-0 -z-10 bg-[#1A1A1B]/80" aria-hidden="true"></div>
             <div class="project-details">
                 <h3 class="font-jersey text-2xl text-[#EAE6E3]">
@@ -39,6 +43,10 @@ import arrow from '../assets/arrow-right-up-line.svg';
 
     .project {
         min-height: var(--project-height, 250px);
+    }
+
+    .project-tint {
+        background: radial-gradient(ellipse at top right, var(--project-tool-background), transparent 76%);
     }
 
     .project-image {

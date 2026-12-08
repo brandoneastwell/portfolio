@@ -1,27 +1,23 @@
 ---
 import type { GetStaticPaths } from "astro";
-import OutdoorReflectionsCaseStudy from "../../components/outdoor-reflections-case-study.astro";
+import ProjectCaseStudy from "../../components/project-case-study.astro";
+import { caseStudies } from "../../data/case-studies";
 import Layout from "../../layouts/Layout.astro";
 import { projects } from "../../data/projects";
 import "../../styles/global.css";
 
-export const getStaticPaths = (() => projects.map(({ slug, title, gitUrl, liveUrl }) => ({
+export const getStaticPaths = (() => projects.map(({ slug, title, gitUrl, liveUrl, img }) => ({
     params: { slug },
-    props: { title, gitUrl, liveUrl },
+    props: { title, gitUrl, liveUrl, img, study: caseStudies[slug] },
 }))) satisfies GetStaticPaths;
 
-const { title, gitUrl, liveUrl } = Astro.props;
-const isOutdoorReflections = Astro.params.slug === "outdoor-reflections";
+const { title, gitUrl, liveUrl, img, study } = Astro.props;
 ---
 
 <Layout title={`${title} | Brandon Eastwell`}>
-    <main class:list={["case-study mx-auto px-6 pt-8 pb-16 text-[#EAE6E3]", isOutdoorReflections ? "max-w-[698px]" : "max-w-[430px]"]}>
+    <main class="case-study mx-auto max-w-[698px] px-6 pt-8 pb-16 text-[#EAE6E3]">
         <a class="font-hanken text-sm underline underline-offset-4" href="/#projects">← Back to projects</a>
-        {isOutdoorReflections ? (
-            <OutdoorReflectionsCaseStudy title={title} gitUrl={gitUrl} liveUrl={liveUrl} />
-        ) : (
-            <h1 class="mt-10 font-jersey text-4xl">{title}</h1>
-        )}
+        <ProjectCaseStudy title={title} gitUrl={gitUrl} liveUrl={liveUrl} img={img} study={study} />
     </main>
 </Layout>
 
