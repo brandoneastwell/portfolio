@@ -36,6 +36,7 @@ export const projects: Project[] = [
         description: "I built a React take-home that handles out-of-order updates from a mock FX options quote stream and protects final quote states from being overwritten.",
         img: liveQuoteBlotterScreenshot.src,
         gitUrl: "https://github.com/brandoneastwell/spectraxe-take-home-test",
+        liveUrl: "http://sremsvwuokwsfch9cha0lhcv.57.129.156.88.sslip.io/",
         tools: ["React", "TypeScript", "Vite"],
         toolBackground: "#245969",
     },
