@@ -16,7 +16,7 @@
         translateZ(var(--foreground-depth, 0px));
 }
 
-.foreground-plane:not(.flex) {
+:where(.foreground-plane:not(.flex)) {
     display: flow-root;
 }
 
