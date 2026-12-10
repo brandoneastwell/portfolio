@@ -13,19 +13,20 @@ import Education from "./education.astro";
 
         <section class="about-topic">
             <h3 class="about-subheading">How I work</h3>
-            <p>I use AI agents to move faster from a question to something I can test. They help me challenge a plan, compare trade-offs, implement focused changes and draft tests. That gives me more time to think through what users need and how a feature should fit into the system. Before I ship, <strong>I review the code myself and verify the behaviour people rely on.</strong></p>
-            <p>I enjoy the detective work when something breaks. I reproduce the issue, trace it from the UI through the API to the database and test one assumption at a time until I isolate the cause. When something is slow, <strong>I measure where the time goes before deciding what to change.</strong> I test the fix against the original failure and document decisions a teammate would need to understand later.</p>
+            <p>I take features from requirements through to deployment. I work out what the interface needs to do, define the API contract and design the data model. I build in small steps, use tests to guide implementation and run automated checks in CI. </p>
+            <p>I use AI agents to challenge my plans, compare trade-offs and speed up focused implementation and testing. Before I ship, I review how the changes fit the existing code and verify that the feature behaves as intended across the stack.</p>
+            <p>I enjoy the detective work when something breaks. I reproduce the issue, trace it from the UI through the API to the database and test one assumption at a time until I isolate the cause. When something is slow, I measure where the time goes before deciding what to change. I document the decisions a teammate would need to understand before changing the code.</p>
         </section>
 
         <section class="about-topic">
             <h3 class="about-subheading">How I think about the product</h3>
-            <p>I start with the users’ needs, what could create friction and what features matter. In <a class="font-semibold text-[#EAE6E3] underline decoration-white/50 underline-offset-4 hover:decoration-white focus-visible:outline-2 focus-visible:outline-offset-2" href="/projects/outdoor-reflections/">Outdoor Reflections</a>, a hiking journal I built, people needed to save notes and sketches even when they lost signal on a hike. <strong>I saved their work in the browser first</strong> so they could keep using the journal offline.</p>
-            <p>People also needed to be able to work on more than one device while an edit was still waiting to sync. I designed and tested what happens when a device reconnects so <strong>an older edit arriving late can’t overwrite newer work.</strong></p>
+            <p>I start with the users’ needs, what could create friction and what features matter. In <a class="text-[#EAE6E3] underline decoration-white/50 underline-offset-4 hover:decoration-white focus-visible:outline-2 focus-visible:outline-offset-2" href="/projects/outdoor-reflections/">Outdoor Reflections</a>, a hiking journal I built, people needed to save notes and sketches even when they lost signal on a hike. To enable them to keep using the journal offline, I saved their work in the locally browser first.</p>
+            <p>People also needed to be able to work on more than one device while an edit was still waiting to sync. I designed and tested what happens when a device reconnects so an older edit arriving late can’t overwrite newer work.</p>
         </section>
 
         <section class="about-topic">
             <h3 class="about-subheading">What I’m learning</h3>
-            <p>I learn unfamiliar tools by trying them on a small piece of a real problem. In applied AI, I’m interested in how to keep a feature useful when the model is uncertain or gets something wrong. One question I’m exploring is how to let people <strong>check and edit an AI suggestion</strong> before it changes something they’ve saved.</p>
+            <p>I learn unfamiliar tools by trying them on a small piece of a real problem. In applied AI, I’m interested in how to keep a feature useful when the model is uncertain or gets something wrong. One question I’m exploring is how to let people check and edit an AI suggestion before it changes something they’ve saved.</p>
         </section>
     </div>
     <div class="about-education"><Education /></div>
